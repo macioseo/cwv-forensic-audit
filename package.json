@@ -1,7 +1,7 @@
 {
   "name": "cwv-forensic-audit",
   "version": "1.0.0",
-  "description": "Suíte automatizada e forense de auditoria de Core Web Vitals (Mobile Moto G PSI + Desktop) sem dependência de LLMs externas.",
+  "description": "Automated forensic Core Web Vitals (CWV) audit suite for Mobile (Moto G PSI) & Desktop with zero external LLM dependencies.",
   "author": "José SEO Ayres <maciotaseo@gmail.com> (https://maciota.com.br)",
   "homepage": "https://maciota.com.br",
   "type": "module",
