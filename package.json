@@ -1,0 +1,32 @@
+{
+  "name": "cwv-forensic-audit",
+  "version": "1.0.0",
+  "description": "Suíte automatizada e forense de auditoria de Core Web Vitals (Mobile Moto G PSI + Desktop) sem dependência de LLMs externas.",
+  "author": "José SEO Ayres <maciotaseo@gmail.com> (https://maciota.com.br)",
+  "homepage": "https://maciota.com.br",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "audit": "node src/cli.ts",
+    "audit:dry": "node src/cli.ts --dry-run",
+    "template:xlsx": "node src/business/createTemplate.ts",
+    "test": "node --test tests/core.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@paulirish/trace_engine": "^0.0.71",
+    "docx": "^9.16.2",
+    "exceljs": "^4.4.0",
+    "playwright-core": "^1.65.2",
+    "third-party-web": "^0.30.0",
+    "web-vitals": "^6.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

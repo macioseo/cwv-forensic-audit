@@ -1,0 +1,4 @@
+# Cole uma URL por linha (até 10 URLs).
+# Opcional: coloque "| Nome do Template" após a URL (ou cole 2 colunas do Excel/Sheets).
+https://www.weglot.com/ | Home
+https://www.weglot.com/pricing | Pricing

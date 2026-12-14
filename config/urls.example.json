@@ -1,0 +1,24 @@
+{
+  "projeto": "Weglot",
+  "cliente": "Weglot",
+  "modo": "padrao",
+  "orcamentoMinutos": 55,
+  "urls": [
+    {
+      "url": "https://www.weglot.com/",
+      "template": "Home"
+    },
+    {
+      "url": "https://www.weglot.com/pricing",
+      "template": "Pricing",
+      "seletores": {
+        "_comentario": "Overrides opcionais por cenário. Use CSS ou 'xpath=...'. Remova se não precisar.",
+        "consentimento": "",
+        "menu": "",
+        "busca": "",
+        "comprar": "",
+        "cep": ""
+      }
+    }
+  ]
+}

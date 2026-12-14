@@ -1,0 +1,337 @@
+{
+  "versao": "1.0.0",
+  "stacks": {
+    "nextjs_radix": {
+      "menu_open": [
+        "[data-slot=\"sheet-trigger\"]",
+        "[data-slot=\"drawer-trigger\"]",
+        "header button[aria-haspopup=\"dialog\"]",
+        "button:has(svg.lucide-menu)",
+        "button:has(svg[data-lucide=\"menu\"])"
+      ],
+      "menu_sub": [
+        "[role=\"dialog\"] [aria-expanded=\"false\"]",
+        "[data-slot=\"sheet-content\"] [data-slot=\"accordion-trigger\"]",
+        "[role=\"dialog\"] button[aria-haspopup]",
+        "[role=\"dialog\"] details > summary"
+      ],
+      "menu_close": [
+        "[data-slot=\"sheet-close\"]",
+        "[role=\"dialog\"] button:has(svg.lucide-x)",
+        "[role=\"dialog\"] button[aria-label*=\"close\" i]",
+        "[role=\"dialog\"] button[aria-label*=\"fechar\" i]"
+      ],
+      "search_input": [
+        "input[enterkeyhint=\"search\"]",
+        "form:has(button[type=\"submit\"]) input[role=\"combobox\"]",
+        "div:has(svg.lucide-search) input",
+        "input[role=\"combobox\"]"
+      ],
+      "search_submit": [
+        "form:has(input[enterkeyhint=\"search\"]) button[type=\"submit\"]",
+        "form:has(input[role=\"combobox\"]) button[type=\"submit\"]",
+        "div:has(svg.lucide-search) ~ button[type=\"submit\"]"
+      ],
+      "accordion_open": [
+        "[data-slot=\"accordion-trigger\"][aria-expanded=\"false\"]",
+        "button[data-slot=\"accordion-trigger\"][data-state=\"closed\"]",
+        "[data-radix-collection-item][aria-expanded=\"false\"]"
+      ],
+      "accordion_close": [
+        "[data-slot=\"accordion-trigger\"][aria-expanded=\"true\"]",
+        "button[data-slot=\"accordion-trigger\"][data-state=\"open\"]",
+        "[data-radix-collection-item][aria-expanded=\"true\"]"
+      ]
+    },
+    "wordpress": {
+      "menu_open": [
+        ".elementor-menu-toggle",
+        ".ast-mobile-menu-trigger-minimal",
+        ".mobile_menu_bar",
+        ".menu-toggle",
+        "#menu-toggle",
+        ".navbar-toggler"
+      ],
+      "menu_sub": [
+        ".elementor-nav-menu .menu-item-has-children > a",
+        ".sub-arrow",
+        ".ast-menu-toggle"
+      ],
+      "accordion_open": [
+        ".elementor-tab-title[aria-expanded=\"false\"]",
+        ".wp-block-kadence-accordion button[aria-expanded=\"false\"]",
+        ".accordion-button.collapsed"
+      ],
+      "accordion_close": [
+        ".elementor-tab-title[aria-expanded=\"true\"]",
+        ".accordion-button:not(.collapsed)"
+      ],
+      "ecommerce_buy": [
+        "button.single_add_to_cart_button",
+        "a.add_to_cart_button"
+      ]
+    },
+    "vtex": {
+      "menu_open": [
+        ".vtex-store-drawer-0-x-openIconContainer",
+        "[class*=\"vtex-store-drawer\"][class*=\"openIcon\"]",
+        "[class*=\"vtex-menu\"] button"
+      ],
+      "menu_close": [
+        ".vtex-store-drawer-0-x-closeIconButton",
+        "[class*=\"vtex-store-drawer\"] button[class*=\"close\"]"
+      ],
+      "search_input": [
+        ".vtex-store-components-3-x-searchBarInnerContainer input",
+        "input[class*=\"searchBar\"]"
+      ],
+      "ecommerce_buy": [
+        "[class*=\"vtex-add-to-cart-button\"] button",
+        "button:has([class*=\"vtex-add-to-cart\"])"
+      ],
+      "ecommerce_cart": [
+        ".vtex-minicart-2-x-openIconContainer button",
+        "[class*=\"vtex-minicart\"] button"
+      ]
+    },
+    "shopify": {
+      "menu_open": [
+        "header-drawer summary",
+        ".header__icon--menu",
+        ".site-nav__mobile-menu-button"
+      ],
+      "menu_close": [
+        ".menu-drawer__close-button",
+        "header-drawer summary[aria-expanded=\"true\"]"
+      ],
+      "ecommerce_buy": [
+        "button[name=\"add\"]",
+        ".product-form__submit"
+      ],
+      "ecommerce_cart": [
+        "#cart-icon-bubble",
+        "a[href=\"/cart\"]"
+      ]
+    },
+    "nuvemshop": {
+      "menu_open": [
+        ".js-toggle-mobile-menu",
+        "[data-toggle=\"#nav-hamburger\"]"
+      ],
+      "ecommerce_buy": [
+        ".js-addtocart",
+        "input.js-prod-submit-form"
+      ],
+      "ecommerce_cep": [
+        ".js-shipping-input",
+        "input[name=\"zipcode\"]"
+      ]
+    },
+    "webflow": {
+      "menu_open": [
+        ".w-nav-button",
+        "[class*=\"w-nav-button\"]"
+      ],
+      "accordion_open": [
+        ".w-dropdown-toggle[aria-expanded=\"false\"]"
+      ]
+    },
+    "angular_mui": {
+      "menu_open": [
+        "button[mat-icon-button]:has(mat-icon)",
+        ".MuiIconButton-root:has(svg[data-testid=\"MenuIcon\"])"
+      ],
+      "accordion_open": [
+        "mat-expansion-panel-header[aria-expanded=\"false\"]",
+        ".MuiAccordionSummary-root[aria-expanded=\"false\"]"
+      ]
+    },
+    "aem_enterprise": {
+      "menu_open": [
+        "label[data-js=\"menu-icon\"]",
+        "label.menu-icon[for=\"menu-btn\"]",
+        "[data-context=\"btn_header-menu-icon\"]"
+      ],
+      "menu_sub": [
+        "a.linkMenuItem.linkSub",
+        "li.menuItem > a[role=\"button\"]",
+        ".header-menu-item a[href=\"#\"]"
+      ],
+      "menu_close": [
+        "#btnFechar",
+        "[data-context=\"btn_header-close-btn\"]",
+        "button.btn-close--show",
+        "span.btn-close__text"
+      ],
+      "accordion_open": [
+        "[data-cmp-hook-accordion=\"button\"][aria-expanded=\"false\"]",
+        "button.cmp-accordion__button[aria-expanded=\"false\"]",
+        "span.cmp-accordion__title"
+      ],
+      "accordion_close": [
+        "[data-cmp-hook-accordion=\"button\"][aria-expanded=\"true\"]",
+        "button.cmp-accordion__button[aria-expanded=\"true\"]"
+      ],
+      "popover_trigger": [
+        "[data-js=\"popover-trigger\"]",
+        "[data-context=\"btn_area-do-cliente\"]",
+        "button.btn_button_popover"
+      ],
+      "carousel_next": [
+        "button.slick-next",
+        "#slick-slide-control01",
+        "a.cmp-cards-insurance-carousel__link"
+      ]
+    },
+    "global": {
+      "lgpd": [
+        "#onetrust-accept-btn-handler",
+        "#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll",
+        "#axeptio_btn_acceptAll",
+        "#didomi-notice-agree-button",
+        ".cky-btn-accept",
+        ".cmplz-accept",
+        "[data-testid*=\"accept\" i][id*=\"cookie\" i]",
+        "button[id*=\"accept\" i][id*=\"cookie\" i]",
+        "button[class*=\"accept\" i][class*=\"cookie\" i]",
+        "[class*=\"lgpd\" i] button",
+        "[id*=\"adopt\" i] button"
+      ],
+      "menu_open": [
+        "label[data-js=\"menu-icon\"]",
+        "[data-context=\"btn_header-menu-icon\"]",
+        "button[aria-label*=\"menu\" i]",
+        "button[aria-controls*=\"menu\" i]",
+        "header button[aria-haspopup=\"menu\"]",
+        "header button[aria-expanded]",
+        "nav button[aria-expanded]",
+        "[class*=\"hamburger\" i]",
+        "[class*=\"menu-toggle\" i]",
+        "header nav a, header nav button"
+      ],
+      "menu_sub": [
+        "a.linkMenuItem.linkSub",
+        "li.menuItem > a[role=\"button\"]",
+        "nav [aria-expanded=\"false\"]",
+        "header [aria-haspopup=\"true\"]",
+        "[class*=\"submenu\" i] > a, [class*=\"dropdown\" i] > button",
+        "nav li a[href=\"#\"]"
+      ],
+      "menu_close": [
+        "#btnFechar",
+        "[data-context=\"btn_header-close-btn\"]",
+        "button.btn-close--show",
+        "button[aria-label*=\"fechar\" i], button[aria-label*=\"close\" i]",
+        "button[aria-expanded=\"true\"]"
+      ],
+      "chat_notification_close": [
+        "[data-testid=\"notification-close\"]",
+        "button[aria-label=\"Dismiss notification\"]",
+        "[data-testid=\"notification-preview\"] button"
+      ],
+      "chat": [
+        "[data-testid=\"launcher-with-badge-cutout-active\"]",
+        ".intercom-lightweight-app-launcher",
+        ".intercom-launcher",
+        "[aria-label*=\"Messenger da Intercom\" i]",
+        "[aria-label*=\"Open Intercom Messenger\" i]",
+        "#intercom-container [role=\"button\"]",
+        "#intercom-container button",
+        "iframe[name=\"intercom-launcher-frame\"]",
+        "iframe[title*=\"chat\" i], iframe[id*=\"launcher\" i], iframe[src*=\"zendesk\" i], iframe[src*=\"intercom\" i], iframe[src*=\"blip\" i], iframe[src*=\"crisp\" i], iframe[src*=\"tawk\" i]",
+        "#hubspot-messages-iframe-container iframe",
+        "[class*=\"whatsapp\" i], a[href*=\"wa.me\"], [class*=\"chat-button\" i], [id*=\"chat\" i] button",
+        "button[aria-label*=\"chat\" i], button[aria-label*=\"ajuda\" i], button[aria-label*=\"atendimento\" i]"
+      ],
+      "video_play": [
+        "button[aria-label*=\"play\" i], button[aria-label*=\"reproduzir\" i], .ytp-large-play-button",
+        "video",
+        "mux-player",
+        "iframe[src*=\"youtube.com\"], iframe[src*=\"youtu.be\"], iframe[src*=\"vimeo.com\"]"
+      ],
+      "video_pause": [
+        "button[aria-label*=\"pause\" i], button[aria-label*=\"pausar\" i]",
+        "video",
+        "mux-player",
+        "iframe[src*=\"youtube.com\"], iframe[src*=\"youtu.be\"], iframe[src*=\"vimeo.com\"]"
+      ],
+      "search_input": [
+        "input[type=\"search\"]",
+        "[role=\"searchbox\"]",
+        "form[role=\"search\"] input",
+        "[class*=\"search\" i] input[type=\"text\"]",
+        "input[name*=\"q\" i]",
+        "input[name*=\"busca\" i]",
+        "input[name*=\"search\" i]",
+        "input[placeholder*=\"busc\" i]",
+        "input[placeholder*=\"pesquis\" i]",
+        "input[placeholder*=\"search\" i]"
+      ],
+      "search_submit": [
+        "form button[type=\"submit\"]",
+        "button[aria-label*=\"buscar\" i], button[aria-label*=\"search\" i]",
+        "[role=\"search\"] button"
+      ],
+      "accordion_open": [
+        "[data-cmp-hook-accordion=\"button\"][aria-expanded=\"false\"]",
+        "button.cmp-accordion__button[aria-expanded=\"false\"]",
+        "[data-slot=\"accordion-trigger\"][aria-expanded=\"false\"]",
+        "button[data-slot=\"accordion-trigger\"][data-state=\"closed\"]",
+        "details:not([open]) > summary",
+        "[class*=\"accordion\" i] button[aria-expanded=\"false\"]",
+        "[class*=\"faq\" i] button, [class*=\"accordion\" i] [role=\"button\"]"
+      ],
+      "accordion_close": [
+        "[data-cmp-hook-accordion=\"button\"][aria-expanded=\"true\"]",
+        "button.cmp-accordion__button[aria-expanded=\"true\"]",
+        "[data-slot=\"accordion-trigger\"][aria-expanded=\"true\"]",
+        "button[data-slot=\"accordion-trigger\"][data-state=\"open\"]",
+        "details[open] > summary",
+        "[class*=\"accordion\" i] button[aria-expanded=\"true\"]"
+      ],
+      "ecommerce_cart": [
+        "a[href*=\"cart\" i], a[href*=\"carrinho\" i], button[aria-label*=\"carrinho\" i], button[aria-label*=\"cart\" i], [class*=\"minicart\" i] button"
+      ],
+      "ecommerce_qty": [
+        "button[aria-label*=\"aumentar\" i], button[aria-label*=\"mais\" i], button[class*=\"plus\" i], button[class*=\"qty-up\" i], input[name*=\"qty\" i], input[name*=\"quantity\" i]"
+      ],
+      "ecommerce_cep": [
+        "input[name*=\"cep\" i], input[id*=\"cep\" i], input[placeholder*=\"cep\" i], input[name*=\"zip\" i], input[name*=\"postal\" i]"
+      ]
+    }
+  },
+  "learned": {
+    "webflow": {
+      "menu_open": [
+        {
+          "selector": "div#site-header > div.boxed.flex > div.flex.gap-4:nth-of-type(2) > div.block.xl\\:hidden > button.inline-flex.gap-2",
+          "hits": 4,
+          "lastHost": "www.datamar.com"
+        }
+      ],
+      "search_input": [
+        {
+          "selector": "#_R_3e5bqd9fivb_-input",
+          "hits": 5,
+          "lastHost": "www.datamar.com"
+        }
+      ]
+    },
+    "nextjs_radix": {
+      "menu_open": [
+        {
+          "selector": "div#site-header > div.boxed.flex > div.flex.gap-4:nth-of-type(2) > div.block.xl\\:hidden > button.inline-flex.gap-2",
+          "hits": 8,
+          "lastHost": "www.datamar.com"
+        }
+      ],
+      "search_input": [
+        {
+          "selector": "#_R_3e5bqd9fivb_-input",
+          "hits": 10,
+          "lastHost": "www.datamar.com"
+        }
+      ]
+    }
+  }
+}
